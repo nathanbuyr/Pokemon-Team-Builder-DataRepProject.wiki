@@ -7,6 +7,8 @@ Fetch Pokémon Stats: Retrieves detailed stats (e.g., Attack, Defense) from the 
 Highlight Stronger Stats: Compares base stats of the selected Pokémon and bolds the higher values.
 
 Display Comparison Result: Shows which Pokémon is overall stronger or if they're evenly matched.
+![image](https://github.com/user-attachments/assets/c2d41917-e303-427a-b5c7-14e1f3091d0b)
+
 
 ***
 
@@ -25,6 +27,8 @@ Pokémon options come from your saved teams. Ensure your teams are already saved
 
 Select Pokémon:
 Use the dropdowns to choose two Pokémon to compare.
+![image](https://github.com/user-attachments/assets/4f4d179c-50ea-4a07-9705-05d97a6bc05c)
+
 
 Start Comparison:
 Click the Compare button to fetch stats and view results.
@@ -32,3 +36,4 @@ Click the Compare button to fetch stats and view results.
 View Results:
 Stats are displayed in individual cards. Stronger stats are bolded automatically.
 A message indicates which Pokémon has better overall stats.
+![image](https://github.com/user-attachments/assets/6c1c88ff-08b2-4bed-b09a-e9a73dd65571)

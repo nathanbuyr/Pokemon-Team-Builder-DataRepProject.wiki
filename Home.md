@@ -1,4 +1,4 @@
-# Welcome to the Pokemon Team Builder!
+# Welcome to the Pokémon Team Builder!
 ### 🌟 About the Project
 The Pokémon Team Builder is a MERN stack application that allows users to:
 1. Browse Pokémon fetched from the [PokéAPI](https://pokeapi.co/).

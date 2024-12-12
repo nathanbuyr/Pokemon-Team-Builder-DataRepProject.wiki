@@ -32,3 +32,14 @@ By pressing the 'Edit' button, users can:
 Teams can be deleted entirely with a single click.
 
 This action removes the team both locally and from the mongoDB database.
+***
+
+### Technical Notes
+Backend Integration: Teams are fetched from and saved to a RESTful API hosted locally (http://localhost:4000).
+
+State Management: useState and useEffect are used for managing teams and lifecycle events.
+
+UI Components:
+* React-Bootstrap: Used for modals, cards, buttons, and forms.
+
+* Axios: Handles HTTP requests for CRUD operations.

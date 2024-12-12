@@ -16,4 +16,7 @@ The Pokémon Team Builder is a MERN stack application that allows users to:
 4. Responsive UI: A clean, mobile-friendly design using React Bootstrap.
 5. Full-Stack Functionality: Built with React (frontend), Node.js + Express (backend), and MongoDB (database).
 
+***
+
+
 This user guide will go through each page, describing its usage and functionality.
